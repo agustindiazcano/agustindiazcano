@@ -5,6 +5,8 @@
 
 6+ years building software and 4+ years shipping production systems across 10+ large-scale platforms used by hundreds of thousands of users across Europe and Latin America. From 2021 to 2025, I worked on full-stack development, insurtech calculation engines, e-commerce platforms, and automated E2E CI/CD pipelines, and reviewed 4,000+ full-stack student projects as a Technical Code Reviewer. Since 2025, I've focused on AI and backend development.
 
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=agustindiazcano&theme=3)](https://git-wrapped.com/profiles/agustindiazcano?theme=3)
+
 ## Featured
 
 - 🏆 **Nov 2026:** **Impact Category Winner** at the **NASA Space Apps Challenge 2026 (Buenos Aires, Argentina, 450+ participants)** with [Tango Horizon](https://github.com/agustindiazcano/nasa-mars-tango-horizon), a team of AI agents for astronaut EVA and rescue in a Mars simulation built on real NASA and USGS data. [Certificate](https://github.com/agustindiazcano/nasa-mars-tango-horizon/blob/main/docs/media/impact-winner-certificate.jpeg)
