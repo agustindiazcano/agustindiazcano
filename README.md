@@ -5,12 +5,12 @@
 
 6+ years building software and 4+ years shipping production systems across 10+ large-scale platforms used by hundreds of thousands of users across Europe and Latin America. From 2021 to 2025, I worked on full-stack development, insurtech calculation engines, e-commerce platforms, and automated E2E CI/CD pipelines, and reviewed 4,000+ full-stack student projects as a Technical Code Reviewer. Since 2025, I've focused on AI and backend development.
 
-[![@agustindiazcano's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=agustindiazcano&theme=0)](https://git-wrapped.com/2026/agustindiazcano)
-
 ## Featured
 
 - 🏆 **Nov 2026:** **Impact Category Winner** at the **NASA Space Apps Challenge 2026 (Buenos Aires, Argentina, 450+ participants)** with [Tango Horizon](https://github.com/agustindiazcano/nasa-mars-tango-horizon), a team of AI agents for astronaut EVA and rescue in a Mars simulation built on real NASA and USGS data. [Certificate](https://github.com/agustindiazcano/nasa-mars-tango-horizon/blob/main/docs/media/impact-winner-certificate.jpeg)
 - 🏆 **Oct 2026:** Won 🥇 **1st Place in Category (Industrial Application)** and 🥉 **3rd Place Overall in Argentina** at the **Global Quantum Computing Hackathon (IonQ x Qollab)** with [QWind](https://github.com/agustindiazcano/qwind-qaoa-windfarm), qualifying for the global evaluation stage (997 participants across 37 countries; $10,000 prize pool). Awarded $200 cash prize and $2,000 in IonQ quantum hardware compute grants.
+
+[![@agustindiazcano's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=agustindiazcano&theme=0)](https://git-wrapped.com/2026/agustindiazcano)
 
 ## AI Usage (Last 30 Days)
 
