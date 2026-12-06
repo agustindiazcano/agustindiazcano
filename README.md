@@ -15,14 +15,14 @@
 ## AI Usage (Last 30 Days)
 
 <!-- AI-USAGE:START -->
-**6.31B tokens** across **297 sessions** in the last 30 days (11-06 to 12-05), from six AI coding agents. That is about 124 months of a median developer (51M tokens/month) or 17 months of a 90th-percentile developer (380M tokens/month), per the [Jellyfish Q1 2026 study](https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains/).
+**5.70B tokens** across **269 sessions** in the last 30 days (11-07 to 12-06), from six AI coding agents. That is about 112 months of a median developer (51M tokens/month) or 15 months of a 90th-percentile developer (380M tokens/month), per the [Jellyfish Q1 2026 study](https://jellyfish.co/blog/is-tokenmaxxing-cost-effective-new-data-from-jellyfish-explains/).
 
 | Agent | Tokens | Sessions | Share |
 |---|---:|---:|---:|
-| Claude Code | 3.62B | 93 | 57.4% |
-| Antigravity | 2.31B | 188 | 36.7% |
-| Meta Muse | 222.7M | 4 | 3.5% |
-| Codex | 152.3M | 12 | 2.4% |
+| Claude Code | 3.62B | 91 | 63.4% |
+| Antigravity | 1.76B | 166 | 30.9% |
+| Meta Muse | 201.3M | 3 | 3.5% |
+| Codex | 123.4M | 9 | 2.2% |
 | Grok | server-side only | 0 | n/a |
 | Cursor | server-side only | 0 | n/a |
 
